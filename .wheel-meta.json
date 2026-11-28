@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1010,
+  "structure": "umbrella",
+  "slug": "financebrokerbrisbane-109",
+  "project": "home-loan-brokers-brisbane-suburb-guide-1ff0fb733ddb0996f71428c",
+  "parent_t1_ref": "financebrokerbrisbane-154",
+  "node_role": "feeder",
+  "money_target": "financebrokerbrisbane.com.au",
+  "primary_kw": "home loan brokers brisbane suburb guide",
+  "intended_url": "https://sitesau.github.io/financebrokerbrisbane-109/",
+  "tier": "T2",
+  "writeback_nonce": "71c2904c55918ed3",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/home-loan-brokers-brisbane-timeline-464b0918bf396032082b74dc9b8/",
+      "anchor": "Home Loan Brokers Brisbane Timeline: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
